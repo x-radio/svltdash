@@ -8,13 +8,17 @@ const config = {
   },
   kit: {
     adapter: adapter({
-      // стандартные опции из доки, можно вообще без объекта оставить
       pages: 'build',
       assets: 'build',
-      fallback: undefined,
-      precompress: true,
-      strict: true
-    })
+      fallback: 'index.html',   // SPA‑fallback, чтобы всё велось на один index
+      precompress: true         // оставляем, как у тебя
+    }),
+    output: {
+      bundleStrategy: 'inline'  // КЛЮЧЕВОЕ: инлайн всего в HTML
+    },
+    router: {
+      type: 'hash'              // КЛЮЧЕВОЕ: роутинг через #, работает и при file://
+    }
   }
 };
 
