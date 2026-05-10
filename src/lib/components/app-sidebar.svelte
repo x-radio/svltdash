@@ -5,7 +5,7 @@
  import SearchIcon from "@lucide/svelte/icons/search";
  import SettingsIcon from "@lucide/svelte/icons/settings";
  import * as Sidebar from "$lib/components/ui/sidebar/index.js";
- 
+
  // Menu items.
  const items = [
   {
@@ -35,7 +35,7 @@
   },
  ];
 </script>
- 
+
 <Sidebar.Root>
  <Sidebar.Content>
   <Sidebar.Group>
