@@ -8,8 +8,8 @@
   import { uiStore } from "$lib/stores/uiStore";
 
   const items = [
-    { title: "Home", url: "#", icon: HouseIcon },
-    { title: "Inbox", url: "#", icon: InboxIcon },
+    { title: "Home", url: "", icon: HouseIcon },
+    { title: "Inbox", url: "#/inbox", icon: InboxIcon },
     { title: "Calendar", url: "#", icon: CalendarIcon },
     { title: "Search", url: "#", icon: SearchIcon },
     { title: "Settings", url: "#", icon: SettingsIcon },
