@@ -11,14 +11,14 @@ const config = {
       pages: 'build',
       assets: 'build',
       fallback: 'index.html',   // SPA‑fallback, чтобы всё велось на один index
-      precompress: true         // оставляем, как у тебя
+      precompress: true         // сжимает все файлы, рядом кладет br и gz
     }),
     output: {
       bundleStrategy: 'inline'  // КЛЮЧЕВОЕ: инлайн всего в HTML
     },
-    router: {
-      type: 'hash'              // КЛЮЧЕВОЕ: роутинг через #, работает и при file://
-    }
+    // router: {                //по умолчанию - pathname
+    //   type: 'hash'              // КЛЮЧЕВОЕ: роутинг через #, работает и при file://
+    // }
   }
 };
 

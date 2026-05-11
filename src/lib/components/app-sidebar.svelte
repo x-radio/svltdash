@@ -8,8 +8,8 @@
   import { uiStore } from "$lib/stores/uiStore";
 
   const items = [
-    { title: "Home", url: "", icon: HouseIcon },
-    { title: "Inbox", url: "#/inbox", icon: InboxIcon },
+    { title: "Home", url: "#", icon: HouseIcon },
+    { title: "Inbox", url: "#", icon: InboxIcon },
     { title: "Calendar", url: "#", icon: CalendarIcon },
     { title: "Search", url: "#", icon: SearchIcon },
     { title: "Settings", url: "#", icon: SettingsIcon },
@@ -35,11 +35,23 @@
             </Sidebar.MenuItem>
           {/each}
 
+            <Sidebar.MenuItem>
+              <Sidebar.MenuButton>
+                  <a href="/"><span>HOME</span></a>
+              </Sidebar.MenuButton>
+            </Sidebar.MenuItem>
+
+            <Sidebar.MenuItem>
+              <Sidebar.MenuButton>
+                  <a href="/inbox"><span>INBOX</span></a>
+              </Sidebar.MenuButton>
+            </Sidebar.MenuItem>
+
           {#each $uiStore.extraMenuItems as extra (extra.id)}
             <Sidebar.MenuItem>
               <Sidebar.MenuButton>
                 {#snippet child({ props })}
-                  <a href="#" {...props}>
+                  <a href="/inbox" {...props}>
                     <span>{extra.title}</span>
                   </a>
                 {/snippet}
